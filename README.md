@@ -79,3 +79,7 @@ sudo docker run -it lemonhall/synology_downloader bash
 	sudo dnf install mesa-libGL
 	sudo docker commit -m "mask_chatpic" -a "lemonhall" edc6a0b410ff lemonhall/mask_chatpic
 	sudo docker push lemonhall/mask_chatpic
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
